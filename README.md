@@ -32,6 +32,16 @@
 - かなり長いですが、そのまま貼り付けてください。
 6. 単語変換したいWebページで先ほど作ったブックマークを押す
 
+# 辞書一覧
+[gist.github.com/ReHideAway](https://gist.github.com/ReHideAway)
+| ファイル名 | 概要 |
+| -- | -- |
+| index.json | 目次ファイル |
+| passiveskills.json | パッシブスキル辞書 |
+| unique.json | ユニークアイテム辞書 |
+| baseitemtypes.json | スキルジェム・装備・カレンシー辞書 |
+
+
 # 注意点
 - 辞書が変更されてもブラウザのキャッシュの影響ですぐに更新されない可能性があります。
 - 同じ英語で違う和訳がある場合（SkillgemとPassiveで同じ単語など）、/（スラッシュ）区切りで2個表示されます。
