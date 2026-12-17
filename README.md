@@ -14,7 +14,8 @@
 
 # Bookmarklet動作確認済みWebページ
 - https://mobalytics.gg/poe-2
-- https://poe.ninja/poe2
+- https://maxroll.gg/poe2
+- https://poe.ninja/poe2 ※poe.ninjaは26/12/17現在、サイト側で日本語表示に対応しています。
 
 # 使用イメージ
 <img src="./img/demo_mobalytics.png" width="450">
